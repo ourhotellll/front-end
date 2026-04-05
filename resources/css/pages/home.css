@@ -1,0 +1,534 @@
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.18);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 900px;
+    margin-left: 120px;
+    margin-top: 140px;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero-content h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 88px;
+    line-height: 1.2;
+    font-weight: normal;
+}
+
+.hero-text {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: white;
+    color: #222;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.35s ease;
+}
+
+.hero-btn:hover {
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    box-shadow: 0 8px 18px rgba(255, 255, 255, 0.12);
+}
+
+.info-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+}
+
+.info-box {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 38px 32px;
+    color: white;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.info-box:nth-child(1) { background: #c79a5b; }
+.info-box:nth-child(2) { background: #9a6f45; }
+.info-box:nth-child(3) { background: #6f4b2f; }
+
+.info-box:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.05);
+}
+
+.info-icon {
+    font-size: 42px;
+    line-height: 1;
+    color: white;
+}
+
+.info-text h4 {
+    font-size: 22px;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.info-text p {
+    font-size: 17px;
+    opacity: 0.95;
+}
+
+/* HOME ROOMS SECTION */
+.home-rooms-section {
+    position: relative;
+    padding: 120px 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.home-rooms-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.home-rooms-content {
+    position: relative;
+    z-index: 2;
+}
+
+.home-rooms-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.home-room-card {
+    background: rgba(20, 20, 20, 0.78);
+    border-radius: 5%;
+    color: white;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    max-width: 360px;
+    margin: 0 auto;
+}
+
+.home-room-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+}
+
+.home-room-image-wrap {
+    position: relative;
+    overflow: hidden;
+}
+
+.home-room-img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.home-main-img {
+    position: relative;
+    z-index: 1;
+    opacity: 1;
+}
+
+.home-hover-img {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    opacity: 0;
+}
+
+.home-room-card:hover .home-hover-img {
+    opacity: 1;
+    transform: scale(1.03);
+}
+
+.home-room-card:hover .home-main-img {
+    opacity: 0;
+    transform: scale(1.03);
+}
+
+.home-room-badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: #d4a24c;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 8px 12px;
+    letter-spacing: 1px;
+}
+
+.home-room-meta {
+    display: flex;
+    gap: 16px;
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.08);
+    font-size: 15px;
+}
+
+.home-room-meta span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.home-room-body {
+    padding: 16px 20px 18px;
+}
+
+.home-room-body h3 {
+    font-size: 22px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.home-room-body p {
+    color: rgba(255, 255, 255, 0.88);
+    line-height: 1.8;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.home-room-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 11px 18px;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.home-room-btn:hover {
+    background: #d4a24c;
+    border-color: #d4a24c;
+}
+
+@media (max-width: 1100px) {
+    .home-rooms-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+    .home-rooms-section {
+        background-attachment: scroll;
+    }
+}
+
+.experience-section {
+    padding: 50px 0;
+    background: linear-gradient(135deg, #29485f 0%, #9a6f45 100%);
+}
+
+.experience-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.experience-images {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.exp-img {
+    object-fit: cover;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.exp-img-1 {
+    width: 280px;
+    height: 480px;
+}
+
+.exp-img-2 {
+    width: 280px;
+    height: 480px;
+    margin-top: 55px;
+}
+
+.experience-text {
+    color: white;
+    max-width: 560px;
+}
+
+.exp-subtitle {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.experience-text h2 {
+    font-size: 54px;
+    line-height: 1.15;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.exp-line {
+    width: 72px;
+    height: 3px;
+    background: #d4a24c;
+    margin-bottom: 26px;
+}
+
+.experience-text p:last-of-type {
+    font-size: 18px;
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 30px;
+}
+
+.exp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 13px 22px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.exp-btn:hover {
+    background: #d4a24c;
+    border-color: #d4a24c;
+    transform: translateY(-2px);
+}
+
+.testimonials-section {
+    position: relative;
+    padding: 100px 0;
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+}
+
+.testimonials-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(20, 35, 40, 0.45);
+}
+
+.testimonials-title {
+    color: #fff;
+    font-size: 64px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.testimonials-line {
+    width: 70px;
+    height: 3px;
+    background: #d4a24c;
+}
+
+.testimonial-box {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 20px 30px;
+}
+
+.quote-icon {
+    font-size: 70px;
+    color: #d4a24c;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.testimonial-text {
+    color: #fff;
+    font-size: 24px;       
+    line-height: 1.8;
+    font-style: italic;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 30px;
+}
+
+.testimonial-name {
+    color: #fff;
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.testimonial-role {
+    color: #d4a24c;
+    font-size: 16px;
+}
+
+.custom-indicators button {
+    width: 10px !important;
+    height: 10px !important;
+    border-radius: 50%;
+    background-color: #fff !important;
+    opacity: 0.5;
+    margin: 0 6px !important;
+    border: none !important;
+}
+
+.custom-indicators .active {
+    background-color: #d4a24c !important;
+    opacity: 1;
+}
+
+
+@media (max-width: 1100px) {
+    .rooms-section .rooms-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 992px) {
+    .experience-wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .experience-images {
+        justify-content: center;
+    }
+
+    .experience-text {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .exp-line {
+        margin: 0 auto 26px;
+    }
+
+    .experience-text h2 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 900px) {
+    .hero-section,
+    .rooms-section,
+    .testimonials-section {
+        background-attachment: scroll;
+    }
+
+    .info-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .info-box {
+        padding: 28px 24px;
+    }
+
+    .info-icon {
+        font-size: 34px;
+    }
+
+    .info-text h4 {
+        font-size: 18px;
+    }
+
+    .info-text p {
+        font-size: 15px;
+    }
+
+    .testimonial-text {
+        font-size: 24px;
+        line-height: 1.7;
+    }
+
+    .hero-content {
+        margin-left: 0;
+        margin-top: 120px;
+        text-align: center; 
+    }
+
+    .hero-content h1 {
+        font-size: 60px;
+    }
+
+    .hero-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 650px) {
+    .experience-images {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .exp-img-1,
+    .exp-img-2 {
+        width: 100%;
+        max-width: 320px;
+        height: 320px;
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonials-section {
+        padding: 70px 0;
+        min-height: auto;
+    }
+
+    .testimonials-title {
+        font-size: 42px;
+    }
+
+    .testimonial-text {
+        font-size: 18px;
+        line-height: 1.7;
+    }
+
+    .quote-icon {
+        font-size: 52px;
+    }
+
+    .testimonial-name {
+        font-size: 18px;
+    }
+}

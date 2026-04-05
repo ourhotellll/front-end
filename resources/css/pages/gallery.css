@@ -1,0 +1,156 @@
+.gallery-page {
+    position: relative;
+    padding: 100px 0 160px 0;
+    overflow: hidden;
+}
+
+.gallery-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(20, 20, 20, 0.35);
+}
+
+.gallery-wrapper{
+    position: relative;
+    z-index: 2;
+}
+
+.gallery-page .section-heading {
+    margin-bottom: 50px;
+}
+
+
+.gallery-page .small-title {
+    display: inline-block;
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    letter-spacing: 2px;
+    color: #c99645;
+    margin-bottom: 0px;
+    line-height: 1;
+}
+
+.gallery-page .section-heading h2 {
+    font-size: 62px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #fff;
+    margin: 0;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 220px;
+    gap: 24px;
+}
+
+.gallery-item.wide {
+    grid-column: span 2;
+}
+
+.gallery-item.tall {
+    grid-row: span 2;
+}
+
+.gallery-card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.gallery-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(212, 162, 76, 0.68);
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    z-index: 1;
+}
+
+.gallery-info {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.35s ease;
+}
+
+.gallery-info h4 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.gallery-info p {
+    font-size: 15px;
+    margin: 0;
+}
+
+.gallery-card:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-card:hover::before {
+    opacity: 1;
+}
+
+.gallery-card:hover .gallery-info {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 991px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 220px;
+    }
+
+    .gallery-item.wide {
+        grid-column: span 2;
+    }
+
+    .gallery-item.tall {
+        grid-row: span 1;
+    }
+}
+
+@media (max-width: 576px) {
+    .gallery-page {
+        padding: 90px 0;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 240px;
+    }
+
+    .gallery-item.wide,
+    .gallery-item.tall {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    .gallery-page .section-heading h2 {
+        font-size: 34px;
+    }
+}

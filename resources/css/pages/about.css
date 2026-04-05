@@ -1,0 +1,235 @@
+.about-page {
+    position: relative;
+    min-height: 100vh;
+    padding: 20px 0 10px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.about-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.about-wrapper {
+    position: relative;
+    z-index: 2;
+    padding: 120px 0 80px;
+}
+
+.about-images {
+    position: relative;
+    min-height: 500px;
+}
+
+.about-card {
+    position: absolute;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.about-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-card-1 {
+    width: 280px;
+    height: 420px;
+    top: 0;
+    left: 40px;
+}
+
+.about-card-2 {
+    width: 280px;
+    height: 420px;
+    top: 70px;
+    left: 260px;
+}
+
+.about-text {
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 560px;
+}
+
+.about-hero {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.about-subtitle {
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    color: #c99645;
+    margin-bottom: -10px;
+    line-height: 1;
+}
+
+.about-title {
+    font-size: 62px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #fff;
+    margin: 0;
+}
+
+.about-text h1 {
+    font-size: 40px;
+    line-height: 1.15;
+    margin-bottom: 18px;
+    font-weight: 150;
+}
+
+.about-line {
+    width: 545px;
+    height: 3px;
+    background: #d4a24c;
+    margin-bottom: 26px;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 25px;
+}
+
+.about-features {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.about-feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 17px;
+    color: white;
+}
+
+.about-feature i {
+    color: #d4a24c;
+    font-size: 22px;
+}
+
+.facilities-section {
+    position: relative;
+    padding: 100px 0 100px 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.facilities-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.facilities-content {
+    padding: 10px 0 100px 0;
+    position: relative;
+    z-index: 2;
+}
+
+.facilities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.facility-item {
+    display: flex;
+    gap: 18px;
+    color: white;
+    background: rgba(255, 255, 255, 0.06);
+    padding: 24px;
+    transition: 0.3s ease;
+}
+
+.facility-item:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.facility-icon {
+    font-size: 34px;
+    color: #d4a24c;
+    flex-shrink: 0;
+    margin-top: 4px;
+}
+
+.facility-item h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.facility-item p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+@media (max-width: 1100px) {
+    .facilities-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 992px) {
+    .about-wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-images {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .about-card {
+        position: static;
+        width: 100%;
+        max-width: 320px;
+        height: 320px;
+    }
+
+    .about-text {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .about-line {
+        margin: 0 auto 26px;
+    }
+
+    .about-features {
+        align-items: center;
+    }
+
+    .about-text h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 900px) {
+    .about-page,
+    .facilities-section {
+        background-attachment: scroll;
+    }
+
+    .facilities-grid {
+        grid-template-columns: 1fr;
+    }
+}
